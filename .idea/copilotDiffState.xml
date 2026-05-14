@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/js/app.js">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/js/app.js" />
+              <option name="originalContent" value="// Scroll reveal&#10;const reveals = document.querySelectorAll('.reveal');&#10;const observer = new IntersectionObserver((entries) =&gt; {&#10;  entries.forEach((entry) =&gt; {&#10;&#9;if (entry.isIntersecting) {&#10;&#9;  entry.target.classList.add('visible');&#10;&#9;}&#10;  });&#10;}, { threshold: 0.12 });&#10;reveals.forEach((reveal) =&gt; observer.observe(reveal));&#10;&#10;// Smooth active nav&#10;const sections = document.querySelectorAll('section[id]');&#10;const navLinks = document.querySelectorAll('.nav-links a');&#10;window.addEventListener('scroll', () =&gt; {&#10;  let current = '';&#10;  sections.forEach((section) =&gt; {&#10;&#9;if (window.scrollY &gt;= section.offsetTop - 100) current = section.id;&#10;  });&#10;  navLinks.forEach((link) =&gt; {&#10;&#9;link.style.color = link.getAttribute('href') === `#${current}` ? 'var(--accent)' : '';&#10;  });&#10;});&#10;&#10;" />
+              <option name="updatedContent" value="// Scroll reveal&#10;const reveals = document.querySelectorAll('.reveal');&#10;const observer = new IntersectionObserver((entries) =&gt; {&#10;  entries.forEach((entry) =&gt; {&#10;&#9;if (entry.isIntersecting) {&#10;&#9;  entry.target.classList.add('visible');&#10;&#9;}&#10;  });&#10;}, { threshold: 0.12 });&#10;reveals.forEach((reveal) =&gt; observer.observe(reveal));&#10;&#10;// Smooth active nav&#10;const sections = document.querySelectorAll('section[id]');&#10;const navLinks = document.querySelectorAll('.nav-links a');&#10;window.addEventListener('scroll', () =&gt; {&#10;  let current = '';&#10;  sections.forEach((section) =&gt; {&#10;&#9;if (window.scrollY &gt;= section.offsetTop - 100) current = section.id;&#10;  });&#10;  navLinks.forEach((link) =&gt; {&#10;&#9;link.style.color = link.getAttribute('href') === `#${current}` ? 'var(--accent)' : '';&#10;  });&#10;});&#10;&#10;// Parallax for the hero visual&#10;const heroVisual = document.querySelector('.hero-visual');&#10;let isTicking = false;&#10;&#10;const updateParallax = () =&gt; {&#10;  if (!heroVisual) return;&#10;  const shift = Math.min(window.scrollY * 0.08, 28);&#10;  heroVisual.style.setProperty('--hero-parallax', `${shift}px`);&#10;  isTicking = false;&#10;};&#10;&#10;window.addEventListener('scroll', () =&gt; {&#10;  if (isTicking) return;&#10;  isTicking = true;&#10;  window.requestAnimationFrame(updateParallax);&#10;});&#10;&#10;updateParallax();&#10;&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
